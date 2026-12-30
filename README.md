@@ -10,9 +10,7 @@ Também desenvolvo projetos pessoais para praticar e consolidar meus conheciment
 
 # Tecnologias e Ferramentas
 
-<img src="https://skillicons.dev/icons?i=python,javascript,typescript,java,react,mysql,docker,vscode,visualstudio,playwright,requests,bs4" />
-
-<img src="https://cdn.simpleicons.org/n8n/EA4B71" height="48" alt="n8n" />
+<img src="https://skillicons.dev/icons?i=python,javascript,typescript,java,react,mysql,docker,vscode,visualstudio,playwright,requests,bs4" /> <img src="https://cdn.simpleicons.org/n8n/EA4B71" height="48" alt="n8n" />
 
 ---
 ## Estatísticas do GitHub
